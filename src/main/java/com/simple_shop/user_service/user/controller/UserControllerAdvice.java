@@ -23,7 +23,7 @@ public final class UserControllerAdvice {
 		final ServiceErrorResponseDto responseDto = new ServiceErrorResponseDto()//
 				.setDetail(exception.getMessage())//
 				.setHttpState(HttpStatus.NOT_FOUND.value())//
-				.setMessage("User not found")//
+				.setMessage("User not found!")//
 				.setTimestamp(Instant.now());
 		return ResponseEntity.status(HttpStatus.NOT_FOUND).body(responseDto);
 	}
